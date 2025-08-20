@@ -1,0 +1,21 @@
+{
+  "name": "bitcoin-mining",
+  "version": "1.0.0",
+  "description": "Chrome extensions backup tool for Bitcoin mining project",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "backup": "node index.js",
+    "upload": "node index.js"
+  },
+  "dependencies": {
+    "ali-oss": "^6.18.1",
+    "archiver": "^6.0.1",
+    "fs": "^0.0.1-security",
+    "path": "^0.12.7",
+    "os": "^0.1.2"
+  },
+  "keywords": ["bitcoin", "mining"],
+  "author": "",
+  "license": "MIT"
+}
